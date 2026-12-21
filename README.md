@@ -1,4 +1,4 @@
-# Regułowy system ekspercki rekomendujący sztukę Williama Shakespeara
+# Regułowy system ekspercki rekomendujący sztukę Williama Shakespeare'a
 
 ## Środowisko i wersje
 
