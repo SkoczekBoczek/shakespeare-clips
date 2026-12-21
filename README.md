@@ -1,4 +1,4 @@
-# Regułowy system ekspercki rekomendujacy sztukę Williama Shakespeara
+# Regułowy system ekspercki rekomendujący sztukę Williama Shakespeara
 
 ## Środowisko i wersje
 
@@ -7,7 +7,7 @@
 - **GUI:** wbudowana biblioteka standardowa tkinter
 
 ## Autorzy
-- Nikodem Witkowski
+- Nikodem Witkowski 164099
 - Jakub Stasierski 163992
 
 ## Architektura projektu
