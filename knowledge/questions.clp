@@ -6,8 +6,7 @@
       (type question)
       (id desired-activity)
       (selection-mode multiple)
-      (options take-nap laugh cry swords all-of-the-above
-               shipwrecks-and-pirates more-chaucer))))
+      (options take-nap laugh cry swords shipwrecks-and-pirates more-chaucer all-of-the-above))))
 
 (defrule ask-murder-reaction
    (desired-activity laugh)
