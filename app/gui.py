@@ -384,7 +384,7 @@ class ExpertSystemApp:
         step_num = len(self.engine.history()) + 1
         hint_key = "multiple_hint" if state.selection_mode == "multiple" else "single_hint"
         self._breadcrumb_label.configure(
-            text=f"{self.resources.ui('step_counter', step=step_num)} — {self.resources.ui(hint_key)}"
+            text=f"{self.resources.ui('step_counter', step=step_num)} - {self.resources.ui(hint_key)}"
         )
         self._next_btn.pack(side="right")
 
@@ -454,7 +454,7 @@ class ExpertSystemApp:
     def _render_conclusion(self, state: UIState) -> None:
         step_num = len(self.engine.history())
         self._breadcrumb_label.configure(
-            text=f"{self.resources.ui('step_counter', step=step_num)} — {self.resources.ui('mode_conclusion')}"
+            text=f"{self.resources.ui('step_counter', step=step_num)} - {self.resources.ui('mode_conclusion')}"
         )
         self._next_btn.pack_forget()
 
@@ -478,14 +478,18 @@ class ExpertSystemApp:
             anchor="w",
         ).pack(fill="x", pady=(0, 4))
 
-        tk.Label(
+        title_label = tk.Label(
             result_box,
             text=conclusion["title"],
             font=FONTS["result_title"],
             bg=PALETTE["parchment_result"],
             fg=PALETTE["ink_dark"],
             anchor="w",
-        ).pack(fill="x")
+            justify="left",
+            wraplength=wrap,
+        )
+        title_label.pack(fill="x")
+        self._wrap_labels.append(title_label)
 
         if conclusion["genre"]:
             tk.Label(
