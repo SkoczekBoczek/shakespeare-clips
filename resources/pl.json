@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "language": "pl",
+    "label": "Polski",
+    "short_label": "PL"
+  },
+  "ui": {
+    "window_title": "Wyrocznia Szekspirowska — System Ekspercki",
+    "banner_title": "WYROCZNIA SZEKSPIROWSKA",
+    "subtitle": "~ Jaką sztukę Szekspira warto zobaczyć? ~",
+    "next_button": "Dalej >>",
+    "back_button": "<< Wstecz",
+    "restart_button": "Od nowa",
+    "language_label": "Język",
+    "step_label": "PYTANIE",
+    "step_counter": "KROK {step}",
+    "multiple_hint": "Wybierz jedną lub kilka opcji",
+    "single_hint": "Wybierz jedną opcję",
+    "mode_multiple": "Wielokrotny",
+    "mode_single": "Jednokrotny",
+    "mode_conclusion": "Konkluzja",
+    "result_banner": "*  REKOMENDOWANA SZTUKA  *",
+    "trace_heading": "Twoja ścieżka wyborów:",
+    "empty_selection_warning": "Wybierz przynajmniej jedną opcję, aby przejść dalej.",
+    "status_ready": "Silnik CLIPS: Gotowy",
+    "status_mode": "Tryb: {mode}"
+  },
+  "questions": {
+    "desired-activity": {
+      "text": "Na co masz ochotę?",
+      "options": {
+        "take-nap": "Uciąć sobie drzemkę",
+        "laugh": "Pośmiać się",
+        "cry": "Popłakać",
+        "swords": "Popatrzeć, jak faceci biegają z mieczami",
+        "all-of-the-above": "Wszystko z powyższych",
+        "shipwrecks-and-pirates": "Chcę po prostu miłą historię z wrakami statków, piratami i kurtyzanami.",
+        "more-chaucer": "To wszystko jest dla mnie zbyt nowoczesne. Macie coś bardziej w stylu Chaucera?"
+      }
+    },
+    "murder-reaction": {
+      "text": "Czy morderstwa, ćwiartowanie i kanibalizm są dla Ciebie...",
+      "options": {
+        "disturbing": "Niepokojące?",
+        "hilarious": "Przekomiczne?"
+      }
+    },
+    "cross-dressing": {
+      "text": "Przebieranki (kobiety w męskich strojach): Tak czy Nie?",
+      "options": {
+        "yes": "Tak!",
+        "no": "Nie."
+      }
+    },
+    "twins-with-cross-dressing": {
+      "text": "Bliźnięta?",
+      "options": {
+        "twins-awesome": "Bliźnięta są super.",
+        "no-twins": "Nie! Żadnych bliźniąt!"
+      }
+    },
+    "forest-setting": {
+      "text": "Czy akcja może dziać się w lesie?",
+      "options": {
+        "love-forests": "O tak, uwielbiam lasy.",
+        "prefer-city": "A może dla odmiany w mieście?"
+      }
+    },
+    "forest-inhabitants": {
+      "text": "Kto jest w tym lesie?",
+      "options": {
+        "shepherds": "Pasterze.",
+        "bandits": "Bandyci."
+      }
+    },
+    "twins-without-cross-dressing": {
+      "text": "A może bliźnięta?",
+      "options": {
+        "sounds-like-fun": "Brzmi jak świetna zabawa!",
+        "how-contrived": "Ale to naciągane."
+      }
+    },
+    "magic-interest": {
+      "text": "Wybrzydzasz! A co powiesz na magię?",
+      "options": {
+        "love-magic": "Oooo, kocham magię!",
+        "no-magic": "Nie ma czegoś takiego."
+      }
+    },
+    "magic-type": {
+      "text": "Jaki rodzaj magii lubisz najbardziej?",
+      "options": {
+        "illusion": "Iluzje!",
+        "fairies": "Wróżki i elfy!",
+        "miracles": "Cuda!"
+      }
+    },
+    "lovers-type": {
+      "text": "Trudny z Ciebie widz. Jakich kochanków wolisz?",
+      "options": {
+        "over-educated": "Przemądrzałych.",
+        "quarrelsome": "Kłótliwych.",
+        "reluctant": "Opierających się.",
+        "married": "Żonatych / zamężnych."
+      }
+    },
+    "violently-quarrelsome": {
+      "text": "Aż do rękoczynów?",
+      "options": {
+        "just-argumentative": "Nie, wystarczy ostra wymiana zdań.",
+        "bring-it-on": "Dawaj, niech lecą iskry!"
+      }
+    },
+    "nun-involved": {
+      "text": "Czy w sprawę zamieszana jest zakonnica?",
+      "options": {
+        "maybe": "...może?",
+        "thats-weird": "Co? Nie! To dziwne!"
+      }
+    },
+    "revenge-opinion": {
+      "text": "Jakie jest Twoje zdanie na temat zemsty?",
+      "options": {
+        "its-the-best": "Jest najlepsza!",
+        "its-pointless": "Jest bez sensu."
+      }
+    },
+    "death-toll": {
+      "text": "Ile ofiar śmiertelnych lubisz w sztuce?",
+      "options": {
+        "high": "Dużo! Dawaj rzeźnię!",
+        "moderate": "Umiarkowanie, z nutą egzystencjalnego bólu.",
+        "very-low": "Bardzo mało. Mam słabe nerwy."
+      }
+    },
+    "most-important": {
+      "text": "Co jest dla Ciebie najważniejsze?",
+      "options": {
+        "love": "Miłość.",
+        "family": "Rodzina.",
+        "power": "Władza."
+      }
+    },
+    "love-type": {
+      "text": "Jaki rodzaj miłości jest najlepszy?",
+      "options": {
+        "stupid-immature": "Głupia, niedojrzała miłość",
+        "stupid-mature": "Głupia, dojrzała miłość",
+        "jealous-obsession": "Zazdrosna obsesja"
+      }
+    },
+    "preferred-parent": {
+      "text": "Wybierz rodzica.",
+      "options": {
+        "mum": "Mama.",
+        "dad": "Tata."
+      }
+    },
+    "work-best-with": {
+      "text": "Z kim najlepiej Ci się współpracuje?",
+      "options": {
+        "friends": "Z przyjaciółmi.",
+        "significant-other": "Z drugą połówką.",
+        "everyone-hates-me": "Wszyscy mnie nienawidzą."
+      }
+    },
+    "english-history": {
+      "text": "Czy historia Anglii nie jest niesamowita?!?",
+      "options": {
+        "prefer-classics": "Eee, wolę starożytnych klasyków.",
+        "really-awesome": "Naprawdę jest!",
+        "unsure": "Hmm, sam nie wiem..."
+      }
+    },
+    "english-history-insistence": {
+      "text": "Nie, serio jest niesamowita. Zaufaj mi.",
+      "options": {
+        "fine-trust-you": "No dobrze, przekonaj mnie."
+      }
+    },
+    "excommunication-exciting": {
+      "text": "Czy ekskomunika brzmi ekscytująco?",
+      "options": {
+        "wow-yes": "Jeszcze jak!",
+        "boring": "Nuuuuda."
+      }
+    },
+    "available-time": {
+      "text": "Ile masz czasu?",
+      "options": {
+        "few-hours": "Tylko kilka godzin.",
+        "all-week": "Mam czas cały tydzień!"
+      }
+    },
+    "character-alignment": {
+      "text": "Wolisz dobrych gości czy złych chłopców?",
+      "options": {
+        "good-guys": "Dobrych gości.",
+        "bad-boys": "Złych chłopców."
+      }
+    },
+    "epic-preference": {
+      "text": "Co wolisz?",
+      "options": {
+        "coming-of-age": "Opowieści o dorastaniu.",
+        "lots-of-battles": "Po prostu mnóstwo, mnóstwo bitew."
+      }
+    }
+  },
+  "conclusions": {
+    "henry-viii": {
+      "title": "Henryk VIII",
+      "genre": "Kronika historyczna",
+      "summary": "Dostojne tudorowskie widowisko pełne królewskich rozwodów i dworskich przemówień — idealne, jeśli liczysz na spokojną drzemkę."
+    },
+    "cymbeline": {
+      "title": "Cymbelin",
+      "genre": "Romans / Wszystko naraz",
+      "summary": "Komedia, tragedia, pojedynki na miecze, przebieranki, trucizny i najazd Rzymian — Szekspir wrzucił tu absolutnie wszystkie gatunki."
+    },
+    "pericles": {
+      "title": "Perykles, książę Tyru",
+      "genre": "Romans / Przygodowa",
+      "summary": "Śródziemnomorska odyseja pełna zagadek, wraków statków, piratów, domów uciech i cudownych rodzinnych spotkań po latach."
+    },
+    "two-noble-kinsmen": {
+      "title": "Dwaj szlachetni krewni",
+      "genre": "Tragikomedia",
+      "summary": "Oparta wprost na „Opowieści rycerza” Chaucera: dwaj rycerscy kuzyni zakochują się w tej samej damie i z braci stają się rywalami."
+    },
+    "titus-andronicus": {
+      "title": "Tytus Andronikus",
+      "genre": "Tragedia zemsty / Czarna komedia",
+      "summary": "Najkrwawsza sztuka Szekspira — rzymskie wendety, ucięte kończyny i groteskowy czarny humor z pasztetem w roli głównej."
+    },
+    "twelfth-night": {
+      "title": "Wieczór Trzech Króli",
+      "genre": "Komedia",
+      "summary": "Rozbite w sztormie bliźnięta, dziewczyna przebrana za pazia, miłosny trójkąt i zarozumiały rządca w żółtych pończochach."
+    },
+    "as-you-like-it": {
+      "title": "Jak wam się podoba",
+      "genre": "Komedia pasterska",
+      "summary": "Wygnani arystokraci uciekają do Lasu Ardeńskiego, gdzie kwitną przebierane romanse wśród błaznów i zakochanych pasterzy."
+    },
+    "two-gentlemen-of-verona": {
+      "title": "Dwaj panowie z Werony",
+      "genre": "Komedia",
+      "summary": "Niestali przyjaciele, bohaterka w męskim przebraniu, banda zaskakująco uprzejmych leśnych rozbójników i pies kradnący każdą scenę."
+    },
+    "merchant-of-venice": {
+      "title": "Kupiec wenecki",
+      "genre": "Komedia / Dramat",
+      "summary": "Sądowa walka o funt ludzkiego ciała, zagadka trzech szkatułek i błyskotliwa bohaterka przebrana za weneckiego prawnika."
+    },
+    "comedy-of-errors": {
+      "title": "Komedia omyłek",
+      "genre": "Farsa / Komedia",
+      "summary": "Nie jedna, lecz dwie pary identycznych bliźniąt trafiają przypadkiem do tego samego miasta, wywołując lawinę nieporozumień."
+    },
+    "tempest": {
+      "title": "Burza",
+      "genre": "Romans",
+      "summary": "Wygnany książę wywołuje sztorm i misternie tkane iluzje na zaczarowanej wyspie, by wyrównać dawne rachunki i uwolnić duchy."
+    },
+    "midsummer-nights-dream": {
+      "title": "Sen nocy letniej",
+      "genre": "Komedia",
+      "summary": "Psotne elfy, eliksir miłosny użyty nie na tych osobach co trzeba, czworo zagubionych kochanków i amator z oślą głową."
+    },
+    "winters-tale": {
+      "title": "Opowieść zimowa",
+      "genre": "Romans",
+      "summary": "Królewska zazdrość, słynna scena pościgu niedźwiedzia, szesnaście lat wygnania i posąg, który w finale cudownie ożywa."
+    },
+    "loves-labours-lost": {
+      "title": "Stracone zachody miłości",
+      "genre": "Komedia",
+      "summary": "Czterech młodych erudytów ślubuje unikać kobiet na rzecz nauki — dokładnie w chwili, gdy przyjeżdżają cztery jeszcze bystrzejsze damy."
+    },
+    "much-ado-about-nothing": {
+      "title": "Wiele hałasu o nic",
+      "genre": "Komedia",
+      "summary": "Ostrzy jak brzytwa rywale Beatrycze i Benedykt toczą słowną wojnę, podczas gdy przyjaciele knują, jak sprawić, by się w sobie zakochali."
+    },
+    "taming-of-the-shrew": {
+      "title": "Poskromienie złośnicy",
+      "genre": "Komedia",
+      "summary": "Huczne, wybuchowe starcie charakterów między ognistą Katarzyną a bezczelnym łowcą posagów Petrukciem w gwarnej Padwie."
+    },
+    "measure-for-measure": {
+      "title": "Miarka za miarkę",
+      "genre": "Sztuka problemowa / Czarna komedia",
+      "summary": "Nowicjuszka staje twarzą w twarz z obłudnym namiestnikiem w moralnie zawiłym Wiedniu pełnym przebrań i trudnych układów."
+    },
+    "alls-well-that-ends-well": {
+      "title": "Wszystko dobre, co się dobrze kończy",
+      "genre": "Sztuka problemowa / Komedia",
+      "summary": "Zdeterminowana Helena uzdrawia króla, by poślubić opornego hrabiego — a potem sprytnym podstępem zdobywa jego serce."
+    },
+    "merry-wives-of-windsor": {
+      "title": "Wesołe kumoszki z Windsoru",
+      "genre": "Komedia",
+      "summary": "Dwie rezolutne mężatki łączą siły, by utrzeć nosa samochwałowi Falstaffowi, pakując go dla nauczki do kosza z brudną bielizną."
+    },
+    "hamlet": {
+      "title": "Hamlet",
+      "genre": "Tragedia",
+      "summary": "Rozdarty duński książę, duch zamordowanego ojca, filozoficzne monologi i pełna napięcia droga do zemsty."
+    },
+    "timon-of-athens": {
+      "title": "Tymon Ateńczyk",
+      "genre": "Tragedia",
+      "summary": "Zbyt hojny Ateńczyk bankrutuje przez fałszywych przyjaciół, zaszywa się w jaskini i bierze na świecie gorzki, mizantropijny odwet."
+    },
+    "romeo-and-juliet": {
+      "title": "Romeo i Julia",
+      "genre": "Tragedia",
+      "summary": "Młodzi kochankowie ze zwaśnionych rodów Werony rzucają się w wir płomiennej, szalonej miłości trwającej zaledwie kilka dni."
+    },
+    "antony-and-cleopatra": {
+      "title": "Antoniusz i Kleopatra",
+      "genre": "Tragedia",
+      "summary": "Dwoje charyzmatycznych władców stawia na szali imperia, armie i korony dla burzliwej, ekstrawaganckiej dojrzałej namiętności."
+    },
+    "othello": {
+      "title": "Otello",
+      "genre": "Tragedia",
+      "summary": "Mistrz manipulacji Jago sączy jad podejrzeń w umysł szlachetnego generała, aż chorobliwa zazdrość niszczy wszystko, co kochał."
+    },
+    "coriolanus": {
+      "title": "Koriolan",
+      "genre": "Tragedia",
+      "summary": "Nieustraszony rzymski wódz gardzi polityką i tłumem, a ugiąć potrafi się tylko przed jedną siłą: swoją nieugiętą matką Wolumnią."
+    },
+    "king-lear": {
+      "title": "Król Lear",
+      "genre": "Tragedia",
+      "summary": "Starzejący się król dzieli państwo na podstawie pochlebstw, popada w obłęd pośród burzy i zbyt późno odkrywa prawdziwą lojalność."
+    },
+    "julius-caesar": {
+      "title": "Juliusz Cezar",
+      "genre": "Tragedia",
+      "summary": "Grupa rzymskich senatorów zawiązuje spisek przeciw rosnącemu w siłę dyktatorowi — by odkryć, że zdrada rujnuje cały sojusz."
+    },
+    "macbeth": {
+      "title": "Makbet",
+      "genre": "Tragedia",
+      "summary": "Podpuszczony przez przepowiednie czarownic i bezwzględnie ambitną żonę szkocki wódz toruje sobie zbrodnią drogę do tronu."
+    },
+    "richard-ii": {
+      "title": "Ryszard II",
+      "genre": "Kronika / Tragedia",
+      "summary": "Poetycki, zapatrzony w siebie monarcha zraża do siebie możnowładców i poddanych, tracąc angielską koronę w lirycznej rozpaczy."
+    },
+    "troilus-and-cressida": {
+      "title": "Troilus i Kresyda",
+      "genre": "Tragedia / Satyra",
+      "summary": "Miecze szczękają pod murami Troi w cynicznym, przewrotnym spojrzeniu na greckich herosów, trojański romans i absurd wojny."
+    },
+    "king-john": {
+      "title": "Król Jan",
+      "genre": "Kronika historyczna",
+      "summary": "Papieska ekskomunika, zmienne sojusze z Francją, dworskie intrygi i cięty język Bastarda kradnącego każdą scenę."
+    },
+    "henry-v": {
+      "title": "Henryk V",
+      "genre": "Kronika historyczna",
+      "summary": "Charyzmatyczny młody król-wojownik porywa mniejszą angielską armię płomiennymi przemowami do triumfu pod Azincourt."
+    },
+    "richard-iii": {
+      "title": "Ryszard III",
+      "genre": "Kronika / Tragedia",
+      "summary": "Najbardziej charyzmatyczny złoczyńca Szekspira kłamie, uwodzi i morduje w drodze na tron — puszczając przy tym oko do widowni."
+    },
+    "henry-iv": {
+      "title": "Henryk IV, części 1 i 2",
+      "genre": "Cykl historyczny",
+      "summary": "Hulaka książę Hal zamienia karczemne eskapady z niezapomnianym Falstaffem na rycerski honor, dorastając do roli króla."
+    },
+    "henry-vi": {
+      "title": "Henryk VI, części 1, 2 i 3",
+      "genre": "Trylogia historyczna",
+      "summary": "Epicki trzyczęściowy maraton Wojny Dwóch Róż pełen skłóconych rodów, walk o tron, Joanny d'Arc i niezliczonych bitew."
+    }
+  }
+}

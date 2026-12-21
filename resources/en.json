@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "language": "en",
+    "label": "English",
+    "short_label": "EN"
+  },
+  "ui": {
+    "window_title": "The Shakespeare Oracle — Expert System",
+    "banner_title": "THE SHAKESPEARE ORACLE",
+    "subtitle": "~ Which Shakespeare Play Should You See? ~",
+    "next_button": "Next >>",
+    "back_button": "<< Back",
+    "restart_button": "Start Over",
+    "language_label": "Language",
+    "step_label": "INQUIRY",
+    "step_counter": "STEP {step}",
+    "multiple_hint": "Choose one or more options",
+    "single_hint": "Choose one option",
+    "mode_multiple": "Multiple",
+    "mode_single": "Single",
+    "mode_conclusion": "Conclusion",
+    "result_banner": "*  YOUR RECOMMENDED PLAY  *",
+    "trace_heading": "Your path of inquiry:",
+    "empty_selection_warning": "Pray, select at least one option before proceeding.",
+    "status_ready": "CLIPS Engine: Ready",
+    "status_mode": "Mode: {mode}"
+  },
+  "questions": {
+    "desired-activity": {
+      "text": "What do you want to do?",
+      "options": {
+        "take-nap": "Take a nap",
+        "laugh": "Laugh",
+        "cry": "Cry",
+        "swords": "Watch guys run around with swords",
+        "all-of-the-above": "All of the above",
+        "shipwrecks-and-pirates": "I just want a nice story with shipwrecks and pirates and prostitutes in it.",
+        "more-chaucer": "All this is a bit modern for me. Do you have anything more Chaucer-y?"
+      }
+    },
+    "murder-reaction": {
+      "text": "Do you find murder, dismemberment, and cannibalism...",
+      "options": {
+        "disturbing": "Disturbing?",
+        "hilarious": "Hilarious?"
+      }
+    },
+    "cross-dressing": {
+      "text": "Cross-dressing: Yea or Nay?",
+      "options": {
+        "yes": "Yes!",
+        "no": "Nay."
+      }
+    },
+    "twins-with-cross-dressing": {
+      "text": "Twins?",
+      "options": {
+        "twins-awesome": "Twins are awesome.",
+        "no-twins": "No! No twins!"
+      }
+    },
+    "forest-setting": {
+      "text": "Can it be set in a forest?",
+      "options": {
+        "love-forests": "Oooh, yes, I love forests.",
+        "prefer-city": "Why not in a city, for a change?"
+      }
+    },
+    "forest-inhabitants": {
+      "text": "Who is in the forest?",
+      "options": {
+        "shepherds": "Shepherds.",
+        "bandits": "Bandits."
+      }
+    },
+    "twins-without-cross-dressing": {
+      "text": "How about twins?",
+      "options": {
+        "sounds-like-fun": "Sounds like fun!",
+        "how-contrived": "How contrived."
+      }
+    },
+    "magic-interest": {
+      "text": "Picky, picky. How about magic?",
+      "options": {
+        "love-magic": "Oooo, I love magic!",
+        "no-magic": "There's no such thing."
+      }
+    },
+    "magic-type": {
+      "text": "What kind of magic do you like?",
+      "options": {
+        "illusion": "Illusion!",
+        "fairies": "Fairies!",
+        "miracles": "Miracles!"
+      }
+    },
+    "lovers-type": {
+      "text": "Wow, you're a tough crowd. How do you like your lovers?",
+      "options": {
+        "over-educated": "Over-educated.",
+        "quarrelsome": "Quarrelsome.",
+        "reluctant": "Reluctant.",
+        "married": "Married."
+      }
+    },
+    "violently-quarrelsome": {
+      "text": "Violently quarrelsome?",
+      "options": {
+        "just-argumentative": "No, just argumentative.",
+        "bring-it-on": "Bring it on!"
+      }
+    },
+    "nun-involved": {
+      "text": "Is there a nun involved?",
+      "options": {
+        "maybe": "...maybe?",
+        "thats-weird": "What? No! That's weird!"
+      }
+    },
+    "revenge-opinion": {
+      "text": "What's your opinion on revenge?",
+      "options": {
+        "its-the-best": "It's the best!",
+        "its-pointless": "It's pointless."
+      }
+    },
+    "death-toll": {
+      "text": "How do you like your death tolls?",
+      "options": {
+        "high": "High! Bring on the bloodbath!",
+        "moderate": "Moderate, with a side of angst.",
+        "very-low": "Very low. I'm squeamish."
+      }
+    },
+    "most-important": {
+      "text": "What is the most important to you?",
+      "options": {
+        "love": "Love.",
+        "family": "Family.",
+        "power": "Power."
+      }
+    },
+    "love-type": {
+      "text": "Which is the best type of love?",
+      "options": {
+        "stupid-immature": "Stupid immature love",
+        "stupid-mature": "Stupid mature love",
+        "jealous-obsession": "Jealous obsession"
+      }
+    },
+    "preferred-parent": {
+      "text": "Pick a parent.",
+      "options": {
+        "mum": "Mum.",
+        "dad": "Dad."
+      }
+    },
+    "work-best-with": {
+      "text": "Who do you work best with?",
+      "options": {
+        "friends": "Friends.",
+        "significant-other": "Significant other.",
+        "everyone-hates-me": "Everyone hates me."
+      }
+    },
+    "english-history": {
+      "text": "Isn't English history awesome?!?",
+      "options": {
+        "prefer-classics": "Eh, I prefer the classics.",
+        "really-awesome": "It really is!",
+        "unsure": "Um, I dunno..."
+      }
+    },
+    "english-history-insistence": {
+      "text": "No, it really is. Trust me.",
+      "options": {
+        "fine-trust-you": "Alright, fine — convince me."
+      }
+    },
+    "excommunication-exciting": {
+      "text": "Is excommunication exciting?",
+      "options": {
+        "wow-yes": "Wow! Is it ever!",
+        "boring": "Boooring."
+      }
+    },
+    "available-time": {
+      "text": "How much time do you have?",
+      "options": {
+        "few-hours": "Just a few hours.",
+        "all-week": "I'm here all week!"
+      }
+    },
+    "character-alignment": {
+      "text": "Do you like good guys or bad boys?",
+      "options": {
+        "good-guys": "Good guys.",
+        "bad-boys": "Bad boys."
+      }
+    },
+    "epic-preference": {
+      "text": "Which do you prefer?",
+      "options": {
+        "coming-of-age": "Coming of age journeys.",
+        "lots-of-battles": "Just lots and lots of battles."
+      }
+    }
+  },
+  "conclusions": {
+    "henry-viii": {
+      "title": "Henry VIII",
+      "genre": "History",
+      "summary": "A stately Tudor pageant of royal divorces and courtly speeches — best enjoyed if you were hoping for a peaceful nap."
+    },
+    "cymbeline": {
+      "title": "Cymbeline",
+      "genre": "Romance / Everything at Once",
+      "summary": "Comedy, tragedy, swordplay, disguises, poisons, and Roman invasions — Shakespeare threw every genre into one wild play."
+    },
+    "pericles": {
+      "title": "Pericles, Prince of Tyre",
+      "genre": "Romance / Adventure",
+      "summary": "A sprawling Mediterranean odyssey packed with riddles, shipwrecks, pirates, brothels, and miraculous reunions."
+    },
+    "two-noble-kinsmen": {
+      "title": "The Two Noble Kinsmen",
+      "genre": "Tragicomedy",
+      "summary": "Adapted straight from Chaucer's Knight's Tale: two chivalric cousins fall for the same lady and turn brotherhood into rivalry."
+    },
+    "titus-andronicus": {
+      "title": "Titus Andronicus",
+      "genre": "Revenge Tragedy / Dark Comedy",
+      "summary": "Shakespeare's bloodiest spectacle — brimming with Roman vendettas, severed limbs, and outrageous cannibalistic baking."
+    },
+    "twelfth-night": {
+      "title": "Twelfth Night",
+      "genre": "Comedy",
+      "summary": "Shipwrecked twins, a woman disguised as a pageboy, tangled love triangles, and one gloriously pranked steward in yellow stockings."
+    },
+    "as-you-like-it": {
+      "title": "As You Like It",
+      "genre": "Pastoral Comedy",
+      "summary": "Exiled nobles flee to the Forest of Arden, where cross-dressing romance blossoms among witty fools and lovestruck shepherds."
+    },
+    "two-gentlemen-of-verona": {
+      "title": "The Two Gentlemen of Verona",
+      "genre": "Comedy",
+      "summary": "Fickle friends, a heroine in disguise, a band of surprisingly polite forest outlaws, and one scene-stealing dog named Crab."
+    },
+    "merchant-of-venice": {
+      "title": "The Merchant of Venice",
+      "genre": "Comedy / Drama",
+      "summary": "A high-stakes courtroom battle over a pound of flesh, three caskets, and a sharp-witted heroine disguised as a Venetian lawyer."
+    },
+    "comedy-of-errors": {
+      "title": "The Comedy of Errors",
+      "genre": "Farce / Comedy",
+      "summary": "Not one, but two sets of identical twins accidentally collide in the same town, unleashing nonstop slapstick and mistaken identity."
+    },
+    "tempest": {
+      "title": "The Tempest",
+      "genre": "Romance",
+      "summary": "An exiled duke conjures a storm and dazzling illusions on an enchanted island to settle old scores and free his spirits."
+    },
+    "midsummer-nights-dream": {
+      "title": "A Midsummer Night's Dream",
+      "genre": "Comedy",
+      "summary": "Mischievous fairies, love potions gone wrong, four bewildered young lovers, and an amateur actor cursed with a donkey's head."
+    },
+    "winters-tale": {
+      "title": "The Winter's Tale",
+      "genre": "Romance",
+      "summary": "A tale of royal jealousy, an iconic bear chase, sixteen years of exile, and a breathtaking statue that miraculously comes to life."
+    },
+    "loves-labours-lost": {
+      "title": "Love's Labour's Lost",
+      "genre": "Comedy",
+      "summary": "Four scholarly young noblemen swear off romance to study — right before four brilliantly witty women arrive to ruin their plans."
+    },
+    "much-ado-about-nothing": {
+      "title": "Much Ado About Nothing",
+      "genre": "Comedy",
+      "summary": "Sharp-tongued rivals Beatrice and Benedick wage a hilarious merry war of wits while their friends plot to make them fall in love."
+    },
+    "taming-of-the-shrew": {
+      "title": "The Taming of the Shrew",
+      "genre": "Comedy",
+      "summary": "A boisterous, combative battle of wills between fiery Katherina and brash fortune-hunter Petruchio in lively Padua."
+    },
+    "measure-for-measure": {
+      "title": "Measure for Measure",
+      "genre": "Problem Play / Dark Comedy",
+      "summary": "A novice nun confronts a hypocritical deputy in a morally tangled Vienna full of disguises, bargains, and uneasy mercy."
+    },
+    "alls-well-that-ends-well": {
+      "title": "All's Well That Ends Well",
+      "genre": "Problem Play / Comedy",
+      "summary": "Determined Helena cures a king to win the reluctant count she loves — then uses clever stratagems to claim her marriage."
+    },
+    "merry-wives-of-windsor": {
+      "title": "The Merry Wives of Windsor",
+      "genre": "Comedy",
+      "summary": "Two clever married women team up to outwit the boastful knight Falstaff, stuffing him into a laundry basket for his troubles."
+    },
+    "hamlet": {
+      "title": "Hamlet",
+      "genre": "Tragedy",
+      "summary": "A brooding Danish prince, a murdered father's ghost, philosophical soliloquies, and a slow-burn quest for vengeance."
+    },
+    "timon-of-athens": {
+      "title": "Timon of Athens",
+      "genre": "Tragedy",
+      "summary": "A generous Athenian bankrupts himself on false friends, retreats to a cave to curse humanity, and delivers biting misanthropic revenge."
+    },
+    "romeo-and-juliet": {
+      "title": "Romeo and Juliet",
+      "genre": "Tragedy",
+      "summary": "Star-crossed teenagers from feuding Veronese families fall headlong into reckless, passionate love over a single fateful week."
+    },
+    "antony-and-cleopatra": {
+      "title": "Antony and Cleopatra",
+      "genre": "Tragedy",
+      "summary": "Two larger-than-life rulers risk empires, armies, and crowns for an extravagant, tempestuous midlife passion."
+    },
+    "othello": {
+      "title": "Othello",
+      "genre": "Tragedy",
+      "summary": "The master manipulator Iago poisons a noble Venetian general's mind until consuming jealousy destroys everything he loves."
+    },
+    "coriolanus": {
+      "title": "Coriolanus",
+      "genre": "Tragedy",
+      "summary": "A ferocious Roman warrior despises politics and can only be swayed by one unstoppable force: his formidable mother Volumnia."
+    },
+    "king-lear": {
+      "title": "King Lear",
+      "genre": "Tragedy",
+      "summary": "An aging monarch divides his kingdom based on flattery, spirals into madness in a raging storm, and learns too late who truly loves him."
+    },
+    "julius-caesar": {
+      "title": "Julius Caesar",
+      "genre": "Tragedy",
+      "summary": "A tight-knit group of Roman senators conspire to assassinate a rising dictator — only to discover that betrayal fractures everything."
+    },
+    "macbeth": {
+      "title": "Macbeth",
+      "genre": "Tragedy",
+      "summary": "Spurred by witches' prophecies and his fiercely ambitious wife, a Scottish general murders his way to a blood-soaked crown."
+    },
+    "richard-ii": {
+      "title": "Richard II",
+      "genre": "History / Tragedy",
+      "summary": "A poetic, self-absorbed king alienates his nobles and subjects alike, losing the English throne in unforgettable lyrical despair."
+    },
+    "troilus-and-cressida": {
+      "title": "Troilus and Cressida",
+      "genre": "Tragedy / Satire",
+      "summary": "Swords clash outside the walls of Troy in a cynical, razor-sharp take on Greek heroes, Trojan lovers, and the absurdity of war."
+    },
+    "king-john": {
+      "title": "King John",
+      "genre": "History",
+      "summary": "Papal excommunication, shifting French alliances, fiery political scheming, and the sharp-tongued Bastard stealing every scene."
+    },
+    "henry-v": {
+      "title": "Henry V",
+      "genre": "History",
+      "summary": "A charismatic young warrior-king rallies his outnumbered English troops with stirring speeches to glorious victory at Agincourt."
+    },
+    "richard-iii": {
+      "title": "Richard III",
+      "genre": "History / Tragedy",
+      "summary": "Shakespeare's most gleefully wicked villain schemes, charms, and murders his way straight to the throne — winking at the audience all the while."
+    },
+    "henry-iv": {
+      "title": "Henry IV, parts 1 & 2",
+      "genre": "History Cycle",
+      "summary": "Wild Prince Hal trades tavern mischief with the unforgettable Falstaff for battlefield honor as he grows into a future king."
+    },
+    "henry-vi": {
+      "title": "Henry VI, parts 1, 2, & 3",
+      "genre": "History Trilogy",
+      "summary": "An epic three-part marathon of the Wars of the Roses packed with rival houses, shifting crowns, Joan of Arc, and endless battles."
+    }
+  }
+}
