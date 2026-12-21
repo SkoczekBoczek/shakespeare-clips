@@ -10,7 +10,7 @@
 - Nikodem Witkowski 164099
 - Jakub Stasierski 163992
 
-# Uruchomienie
+## Uruchomienie
 ```
 python -m pip install -r requirements.txt
 python main.py
