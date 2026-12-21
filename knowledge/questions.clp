@@ -1,3 +1,4 @@
+; Reguły zawierające pytania
 (defrule ask-desired-activity
    (not (desired-activity ?))
    =>

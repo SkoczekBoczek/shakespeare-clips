@@ -1,3 +1,7 @@
+# Kod odpowiedzialny za komunikację z systemem CLIPS,
+# wczytuje pliki .clp z bazy wiedzy (plik templates.clp wczytywany jako pierwszy definiuje
+# szablon faktu ui-state w którym zapisywany jest bieżący wynik),
+# zapisuje odpowiedzi użytkownika jako fakty 
 from __future__ import annotations
 
 from dataclasses import dataclass, field
@@ -13,7 +17,6 @@ SelectionMode = Literal["single", "multiple"]
 
 @dataclass(frozen=True)
 class UIState:
-
     type: StateType
     id: str
     selection_mode: SelectionMode = "single"
@@ -21,7 +24,6 @@ class UIState:
 
 
 class ExpertSystemEngine:
-
     def __init__(self, knowledge_dir: Path) -> None:
         self.knowledge_dir = knowledge_dir
         self._env = clips.Environment()

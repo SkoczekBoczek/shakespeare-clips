@@ -1,3 +1,4 @@
+; Szablon faktu ui-state do przekazywania obecnego stanu programu
 (deftemplate ui-state
    (slot type
       (type SYMBOL)

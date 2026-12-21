@@ -1,3 +1,5 @@
+# Kod definiujący interfejs graficzny z Tkinter
+
 from __future__ import annotations
 
 import tkinter as tk

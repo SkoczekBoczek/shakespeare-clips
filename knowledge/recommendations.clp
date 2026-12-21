@@ -1,3 +1,4 @@
+; Reguły produkcji
 (defrule recommend-henry-viii
    (desired-activity take-nap)
    (not (desired-activity ~take-nap))
